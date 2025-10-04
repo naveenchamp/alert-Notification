@@ -1,0 +1,47 @@
+/* Write your CSS here */
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  align-self: center;
+}
+
+.content {
+  align-self: center;
+}
+
+.para {
+  font-family: 'roboto';
+  font-size: 12px;
+  color: #475569;
+}
+
+.success {
+  color: #2dca73;
+  font-family: 'roboto';
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.error {
+  color: #ff0b37;
+  font-family: 'roboto';
+  font-size: 18px;
+  font-weight: 700;
+}
+.info {
+  color: #0f81e0;
+  font-family: 'roboto';
+  font-size: 18px;
+  font-weight: 700;
+}
+.warning {
+  color: #ffb800;
+  font-family: 'roboto';
+  font-size: 18px;
+  font-weight: 700;
+}

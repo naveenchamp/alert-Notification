@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.eachNote {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border: 2px #64748b solid;
+  width: 650px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  padding: 10px;
+}
+.icon {
+  align-self: center;
+}
